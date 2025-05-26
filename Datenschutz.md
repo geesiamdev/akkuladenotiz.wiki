@@ -1,3 +1,7 @@
+The following privacy notice was published with Termly.io for compliance reasons with the Google Play Store. However, "Akkuladenotiz" / "Battery Charge Reminder" has never stored and processed and will never store and process personal data in any way for which a privacy notice would be relevant.
+
+
+
 PRIVACY NOTICE
 
 Last updated May 26, 2025
